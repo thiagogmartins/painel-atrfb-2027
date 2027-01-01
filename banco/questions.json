@@ -1,0 +1,1058 @@
+{
+ "D01": {
+  "ans": 1,
+  "disc": "POR",
+  "expl": "A crase é a fusão da preposição 'a' com o artigo feminino 'a'. Só ocorre quando o termo regente exige a preposição e o termo regido é feminino e admite artigo. A FGV costuma explorar a falta de paralelismo em 'de... às' e 'das... a'.",
+  "lvl": "básico",
+  "opts": [
+   "O auditor começou à analisar os documentos apresentados.",
+   "Refiro-me à servidora que atendeu o contribuinte ontem.",
+   "O prazo para impugnação foi prorrogado à pedido do interessado.",
+   "A reunião com os contribuintes ocorrerá de 14h às 18h.",
+   "Após o exame dos autos, a equipe chegou à uma conclusão."
+  ],
+  "ref": "Norma-padrão: emprego do acento grave",
+  "set": "diag",
+  "stem": "Assinale a frase em que o acento indicativo de crase está empregado corretamente.",
+  "topic": "POR-8",
+  "why": [
+   "Não há crase antes de verbo no infinitivo.",
+   "Correto: 'referir-se a' (preposição) + 'a servidora' (artigo) = à.",
+   "Não há crase antes de palavra masculina ('pedido').",
+   "Com a preposição isolada 'de', usa-se 'a' sem acento: 'de 14h a 18h'. Com crase, o correto é 'das 14h às 18h' (paralelismo).",
+   "Não há crase antes de artigo indefinido ('uma')."
+  ]
+ },
+ "D02": {
+  "ans": 4,
+  "disc": "POR",
+  "expl": "Duas armadilhas clássicas: verbos impessoais (haver = existir; fazer = tempo decorrido) transmitem a impessoalidade ao verbo auxiliar, e o 'se' apassivador exige concordância com o sujeito paciente.",
+  "lvl": "intermediário",
+  "opts": [
+   "Aluga-se salas comerciais no centro da cidade.",
+   "Devem haver recursos pendentes de julgamento.",
+   "Houveram muitas impugnações ao lançamento.",
+   "Fazem dez anos que a norma foi editada.",
+   "Existem divergências relevantes entre os pareceres."
+  ],
+  "ref": "Concordância verbal: verbos impessoais e voz passiva sintética",
+  "set": "diag",
+  "stem": "Assinale a frase em que a concordância verbal segue a norma-padrão.",
+  "topic": "POR-6.4",
+  "why": [
+   "Na voz passiva sintética, o verbo concorda com o sujeito paciente: 'Alugam-se salas'.",
+   "O auxiliar de 'haver' impessoal também fica no singular: 'Deve haver'.",
+   "'Haver' no sentido de existir é impessoal: 'Houve muitas impugnações'.",
+   "'Fazer' indicando tempo decorrido é impessoal: 'Faz dez anos'.",
+   "Correto: 'existir' é pessoal e concorda com o sujeito 'divergências'."
+  ]
+ },
+ "D03": {
+  "ans": 2,
+  "disc": "POR",
+  "expl": "Questões de reescrita da FGV cobram a relação lógica dos conectores. Embora, ainda que, conquanto, mesmo que e se bem que são concessivos e exigem o subjuntivo.",
+  "lvl": "intermediário",
+  "opts": [
+   "A arrecadação cresceu; portanto, o déficit persistiu.",
+   "Como a arrecadação cresceu, o déficit persistiu.",
+   "Ainda que a arrecadação tenha crescido, o déficit persistiu.",
+   "Se a arrecadação crescesse, o déficit persistiria.",
+   "À medida que a arrecadação cresceu, o déficit persistiu."
+  ],
+  "ref": "Coesão: conectores e relações de sentido",
+  "set": "diag",
+  "stem": "Considere a frase: \"Embora a arrecadação tenha crescido, o déficit persistiu.\" Assinale a reescrita que preserva o sentido original e a correção gramatical.",
+  "topic": "POR-3.1.2",
+  "why": [
+   "'Portanto' expressa conclusão.",
+   "'Como' anteposto expressa causa, e não concessão.",
+   "Correto: 'ainda que' é concessivo, como 'embora', e mantém o subjuntivo.",
+   "'Se' expressa condição hipotética.",
+   "'À medida que' expressa proporção."
+  ]
+ },
+ "D04": {
+  "ans": 0,
+  "disc": "POR",
+  "expl": "Regra de ouro: nunca separe sujeito de verbo nem verbo de complemento. Termos intercalados exigem duas vírgulas. Orações adjetivas explicativas levam vírgulas; as restritivas, não.",
+  "lvl": "básico",
+  "opts": [
+   "O edital, publicado em dezembro, prevê 146 vagas.",
+   "Os servidores que faltaram à reunião, serão notificados.",
+   "Os candidatos, que estudaram com método obtiveram boas notas.",
+   "Informamos, que o prazo de inscrição já terminou.",
+   "A Receita Federal, publicou o edital no Diário Oficial."
+  ],
+  "ref": "Pontuação",
+  "set": "diag",
+  "stem": "Assinale a frase corretamente pontuada.",
+  "topic": "POR-9.1",
+  "why": [
+   "Correto: o aposto/adjunto explicativo 'publicado em dezembro' está isolado por duas vírgulas.",
+   "A oração restritiva integra o sujeito; a vírgula antes de 'serão' separa sujeito e verbo.",
+   "A oração explicativa deve ser isolada por duas vírgulas; falta a segunda, depois de 'método'.",
+   "Não se separa o verbo de seu objeto (oração objetiva direta).",
+   "Não se separa o sujeito do verbo com vírgula."
+  ]
+ },
+ "D05": {
+  "ans": 4,
+  "disc": "ING",
+  "expl": "Main-idea questions: look for the topic sentence, usually the first one, and discard extreme alternatives ('every', 'no longer', 'eliminated').",
+  "lvl": "básico",
+  "opts": [
+   "officers no longer examine any consignments.",
+   "algorithms have eliminated bias from customs controls.",
+   "legitimate trade has been decreasing because of data analytics.",
+   "customs officers should physically inspect every container.",
+   "risk management lets customs focus on risky shipments while easing legitimate trade."
+  ],
+  "ref": "Reading comprehension: main idea",
+  "set": "diag",
+  "stem": "Text: \"Customs administrations increasingly rely on risk management to target high-risk shipments while facilitating legitimate trade. Rather than inspecting every container, officers use data analytics to select consignments for examination. Nevertheless, critics argue that algorithms may reproduce historical biases if the underlying data are flawed.\" — The main idea of the text is that:",
+  "topic": "ING-1.2",
+  "why": [
+   "Officers still select consignments for examination.",
+   "The critics claim algorithms MAY reproduce bias.",
+   "Nothing in the text says trade is decreasing.",
+   "The text says the opposite ('rather than inspecting every container').",
+   "Correct: this paraphrases the first sentence, the topic sentence."
+  ]
+ },
+ "D06": {
+  "ans": 4,
+  "disc": "ING",
+  "expl": "Know the main linking words: contrast (however, nevertheless, yet, although), addition (moreover, furthermore), conclusion (therefore, thus, hence).",
+  "lvl": "básico",
+  "opts": [
+   "Because",
+   "Likewise",
+   "Moreover",
+   "Therefore",
+   "However"
+  ],
+  "ref": "Connectors",
+  "set": "diag",
+  "stem": "(Same text as the previous question.) In the third sentence, \"Nevertheless\" could be replaced, without change in meaning, by:",
+  "topic": "ING-1.1",
+  "why": [
+   "Because = cause (and it is not a sentence adverb).",
+   "Likewise = similarity.",
+   "Moreover = addition.",
+   "Therefore = conclusion.",
+   "Correct: nevertheless/however = contrast."
+  ]
+ },
+ "D07": {
+  "ans": 1,
+  "disc": "ING",
+  "expl": "Inference questions require what the text supports, not outside knowledge. Distractors bring in plausible but unmentioned ideas.",
+  "lvl": "intermediário",
+  "opts": [
+   "algorithms are slower than human officers.",
+   "flawed data may lead algorithms to repeat past unfair patterns.",
+   "trade facilitation is illegal.",
+   "data analytics is too expensive for customs.",
+   "officers inspect too many containers."
+  ],
+  "ref": "Inference",
+  "set": "diag",
+  "stem": "(Same text.) It can be inferred that the critics are concerned that:",
+  "topic": "ING-1.3",
+  "why": [
+   "Speed is not mentioned.",
+   "Correct: 'reproduce historical biases if the underlying data are flawed'.",
+   "Not mentioned.",
+   "Cost is not mentioned.",
+   "Not mentioned."
+  ]
+ },
+ "D08": {
+  "ans": 0,
+  "disc": "ING",
+  "expl": "'Rather than' expresses preference or substitution.",
+  "lvl": "básico",
+  "opts": [
+   "instead of inspecting every container",
+   "after inspecting every container",
+   "in addition to inspecting every container",
+   "until they inspect every container",
+   "because they inspect every container"
+  ],
+  "ref": "Vocabulary in context",
+  "set": "diag",
+  "stem": "(Same text.) \"Rather than inspecting every container\" means:",
+  "topic": "ING-1.1",
+  "why": [
+   "Correct: 'rather than' = instead of.",
+   "Time sequence, not substitution.",
+   "'In addition to' = addition, not substitution.",
+   "Time limit.",
+   "Cause."
+  ]
+ },
+ "D09": {
+  "ans": 3,
+  "disc": "RLM",
+  "expl": "Memorize: a negação de 'se p, então q' é 'p e não q'. A contrapositiva é equivalente; a inversa e a recíproca, não.",
+  "lvl": "intermediário",
+  "opts": [
+   "O contribuinte não entrega a declaração ou é multado.",
+   "Se o contribuinte é multado, então não entregou a declaração.",
+   "O contribuinte não entrega a declaração e não é multado.",
+   "O contribuinte entrega a declaração e é multado.",
+   "Se o contribuinte não entrega a declaração, então é multado."
+  ],
+  "ref": "Lógica proposicional: negação da condicional",
+  "set": "diag",
+  "stem": "A negação lógica da proposição \"Se o contribuinte entrega a declaração, então não é multado\" é:",
+  "topic": "RLM-1.1.3",
+  "why": [
+   "'~p ∨ q' é equivalente à própria condicional, mas com q mal negado. A negação nunca é uma disjunção nesse formato.",
+   "É a contrapositiva (~q → ~p), equivalente à original, e não sua negação.",
+   "Não corresponde a p ∧ ~q.",
+   "Correto: ~(p → q) ≡ p ∧ ~q. Aqui q = 'não é multado', então ~q = 'é multado'.",
+   "Essa é a inversa da condicional, e não sua negação."
+  ]
+ },
+ "D10": {
+  "ans": 3,
+  "disc": "RLM",
+  "expl": "Sem reposição, o espaço amostral diminui a cada retirada. Também é possível por combinação: C(3,2)/C(5,2) = 3/10.",
+  "lvl": "básico",
+  "opts": [
+   "9/25",
+   "1/5",
+   "3/5",
+   "3/10",
+   "2/5"
+  ],
+  "ref": "Probabilidade",
+  "set": "diag",
+  "stem": "Uma urna contém 3 bolas brancas e 2 pretas. Retiram-se duas bolas, sucessivamente e sem reposição. A probabilidade de ambas serem brancas é:",
+  "topic": "RLM-2.2",
+  "why": [
+   "Seria o resultado com reposição: (3/5)².",
+   "Erro de cálculo.",
+   "É a probabilidade de apenas a primeira bola ser branca.",
+   "Correto: (3/5)·(2/4) = 6/20 = 3/10.",
+   "Erro de cálculo."
+  ]
+ },
+ "D11": {
+  "ans": 2,
+  "disc": "RLM",
+  "expl": "Nos juros compostos, M = C(1+i)^n. Observe se a questão pede o montante ou os juros.",
+  "lvl": "básico",
+  "opts": [
+   "R$ 1.000,00",
+   "R$ 12.000,00",
+   "R$ 2.100,00",
+   "R$ 2.210,00",
+   "R$ 2.000,00"
+  ],
+  "ref": "Matemática financeira",
+  "set": "diag",
+  "stem": "Um capital de R$ 10.000,00 é aplicado a juros compostos de 10% ao mês por 2 meses. O valor dos juros obtidos é:",
+  "topic": "RLM-1.3",
+  "why": [
+   "Seriam os juros de 1 mês.",
+   "Esse valor é o montante a juros simples.",
+   "Correto: M = 10.000·1,1² = 12.100; J = 2.100.",
+   "Erro de cálculo (1,1³ seria 13.310).",
+   "Seriam juros simples."
+  ]
+ },
+ "D12": {
+  "ans": 3,
+  "disc": "RLM",
+  "expl": "A média é sensível a valores extremos; a mediana, não. Quando a média é maior que a mediana, a distribuição tem assimetria à direita.",
+  "lvl": "intermediário",
+  "opts": [
+   "a variância é nula.",
+   "a moda é 5.",
+   "a amplitude total é 10.",
+   "a média é maior que a mediana.",
+   "a mediana é 5."
+  ],
+  "ref": "Estatística descritiva",
+  "set": "diag",
+  "stem": "Considere a amostra {2, 4, 4, 5, 10}. É correto afirmar que:",
+  "topic": "RLM-2.1.3",
+  "why": [
+   "A variância só é nula se todos os valores forem iguais.",
+   "A moda é 4 (valor mais frequente).",
+   "A amplitude é 10 − 2 = 8.",
+   "Correto: média = 25/5 = 5 > mediana = 4 (o valor extremo 10 puxa a média para cima, assimetria positiva).",
+   "A mediana (termo central do rol) é 4."
+  ]
+ },
+ "D13": {
+  "ans": 3,
+  "disc": "DC",
+  "expl": "Distinção-chave: a norma contida nasce com eficácia plena e pode ser restringida; a limitada nasce dependente de lei. A expressão 'nos termos da lei' sozinha não decide a classificação: é preciso ver se o direito já é exercível.",
+  "lvl": "intermediário",
+  "opts": [
+   "plena.",
+   "limitada de princípio institutivo.",
+   "exaurida.",
+   "contida.",
+   "limitada de princípio programático."
+  ],
+  "ref": "CF/88, art. 5º, XIII; classificação de José Afonso da Silva",
+  "set": "diag",
+  "stem": "O art. 5º, XIII, da CF/88 dispõe ser 'livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer'. Segundo a classificação de José Afonso da Silva, trata-se de norma de eficácia:",
+  "topic": "DC-5.1",
+  "why": [
+   "A norma plena não admite restrição por lei.",
+   "A norma de princípio institutivo depende de lei para estruturar órgãos ou instituições.",
+   "A norma exaurida é a do ADCT que já cumpriu sua função.",
+   "Correto: produz efeitos imediatos, mas a lei pode restringi-los (exigir qualificações).",
+   "A norma programática fixa programas e fins para o Estado."
+  ]
+ },
+ "D14": {
+  "ans": 1,
+  "disc": "DC",
+  "expl": "O rol do art. 103 é taxativo. Não há legitimados municipais. Lembre também a pertinência temática exigida pelo STF de Governadores, Mesas de Assembleias, confederações sindicais e entidades de classe (legitimados especiais).",
+  "lvl": "básico",
+  "opts": [
+   "o Governador de Estado.",
+   "o Prefeito de capital de Estado.",
+   "partido político com representação no Congresso Nacional.",
+   "o Conselho Federal da Ordem dos Advogados do Brasil.",
+   "o Procurador-Geral da República."
+  ],
+  "ref": "CF/88, art. 103",
+  "set": "diag",
+  "stem": "NÃO está entre os legitimados para propor ação direta de inconstitucionalidade perante o STF (CF, art. 103):",
+  "topic": "DC-8.3",
+  "why": [
+   "Legitimado (art. 103, V).",
+   "Correto: prefeitos não constam do rol do art. 103.",
+   "Legitimado (art. 103, VIII).",
+   "Legitimado (art. 103, VII).",
+   "Legitimado (art. 103, VI)."
+  ]
+ },
+ "D15": {
+  "ans": 2,
+  "disc": "DC",
+  "expl": "Atenção às porcentagens e a quem recebe. O IRRF sobre rendimentos pagos por Estados e Municípios pertence a cada ente pagador.",
+  "lvl": "avançado",
+  "opts": [
+   "aos Estados a totalidade do ITR arrecadado sobre imóveis situados em seu território.",
+   "ao Estado de origem 70% do IOF incidente sobre o ouro como ativo financeiro.",
+   "aos Estados o produto da arrecadação do imposto de renda incidente na fonte sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e fundações.",
+   "à União a totalidade do IR retido na fonte pelos Municípios sobre os salários de seus servidores.",
+   "aos Municípios a totalidade do IPVA dos veículos licenciados em seus territórios."
+  ],
+  "ref": "CF/88, arts. 153, § 5º; 157, I; 158, I a III",
+  "set": "diag",
+  "stem": "Sobre a repartição constitucional das receitas tributárias, é correto afirmar que pertence:",
+  "topic": "DC-17.1.2",
+  "why": [
+   "O ITR é repartido com os Municípios (50%, ou 100% se o Município optar por fiscalizar e cobrar — art. 158, II), e não com os Estados.",
+   "O IOF-ouro cabe 30% ao Estado de origem e 70% ao Município de origem (art. 153, § 5º).",
+   "Correto: art. 157, I.",
+   "O IR retido na fonte pelos Municípios pertence aos próprios Municípios (art. 158, I).",
+   "Do IPVA, 50% pertence aos Municípios (art. 158, III)."
+  ]
+ },
+ "D16": {
+  "ans": 1,
+  "disc": "DC",
+  "expl": "Clássico de prova: república e voto obrigatório não são cláusulas pétreas expressas.",
+  "lvl": "intermediário",
+  "opts": [
+   "a forma federativa de Estado.",
+   "a forma republicana de governo.",
+   "a separação dos Poderes.",
+   "os direitos e garantias individuais.",
+   "o voto direto, secreto, universal e periódico."
+  ],
+  "ref": "CF/88, art. 60, § 4º",
+  "set": "diag",
+  "stem": "Entre as matérias abaixo, a única que NÃO é cláusula pétrea expressa no art. 60, § 4º, da CF/88 é:",
+  "topic": "DC-9",
+  "why": [
+   "É cláusula pétrea (inciso I).",
+   "Correto: a forma republicana não consta do § 4º (parte da doutrina a considera limite implícito).",
+   "É cláusula pétrea (inciso III).",
+   "É cláusula pétrea (inciso IV).",
+   "É cláusula pétrea (inciso II). Atenção: o voto obrigatório NÃO é."
+  ]
+ },
+ "D17": {
+  "ans": 1,
+  "disc": "DA",
+  "expl": "Diferencie exigibilidade (meios indiretos de coerção) de executoriedade (meios diretos). A multa é exigível, mas não autoexecutória.",
+  "lvl": "intermediário",
+  "opts": [
+   "Somente o Poder Judiciário pode anular atos administrativos ilegais.",
+   "A cobrança forçada de multa administrativa não paga depende, em regra, de execução judicial, pois falta autoexecutoriedade a esse ato.",
+   "A presunção de legitimidade é absoluta e não admite prova em contrário.",
+   "A autoexecutoriedade depende sempre de previsão legal expressa.",
+   "A imperatividade está presente em todos os atos administrativos, inclusive nos negociais."
+  ],
+  "ref": "Doutrina (Di Pietro); Súmula 473/STF",
+  "set": "diag",
+  "stem": "Acerca dos atributos do ato administrativo, assinale a afirmativa correta.",
+  "topic": "DA-3.1",
+  "why": [
+   "A própria Administração anula seus atos (autotutela — Súmula 473 do STF).",
+   "Correto: a Administração aplica a multa (exigibilidade), mas a cobrança forçada se dá por execução fiscal.",
+   "A presunção é relativa (iuris tantum).",
+   "Também existe autoexecutoriedade em situações de urgência, mesmo sem previsão expressa.",
+   "Atos negociais (licenças, autorizações) e enunciativos não têm imperatividade."
+  ]
+ },
+ "D18": {
+  "ans": 2,
+  "disc": "DA",
+  "expl": "Art. 54: 5 anos, salvo má-fé. Para efeitos patrimoniais contínuos, o prazo conta da percepção do primeiro pagamento.",
+  "lvl": "básico",
+  "opts": [
+   "3 anos, contados da prática do ato, em qualquer caso.",
+   "5 anos, contados da ciência da ilegalidade pela Administração.",
+   "5 anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+   "10 anos, contados da prática do ato, salvo má-fé.",
+   "prazo indeterminado, pois atos nulos não convalescem."
+  ],
+  "ref": "Lei 9.784/1999, art. 54",
+  "set": "diag",
+  "stem": "Nos termos da Lei nº 9.784/1999, o direito da Administração de anular atos administrativos de que decorram efeitos favoráveis aos destinatários decai em:",
+  "topic": "DA-9",
+  "why": [
+   "O prazo não é de 3 anos.",
+   "O termo inicial é a prática do ato (ou, para efeitos patrimoniais contínuos, o primeiro pagamento — § 1º).",
+   "Correto: art. 54, caput.",
+   "O prazo da lei é de 5 anos.",
+   "A lei fixa prazo decadencial em nome da segurança jurídica."
+  ]
+ },
+ "D19": {
+  "ans": 1,
+  "disc": "DA",
+  "expl": "Abandono: mais de 30 dias consecutivos, com intenção. Inassiduidade: 60 dias interpolados em 12 meses, sem justa causa. Ambos levam à demissão e são apurados pelo rito sumário (art. 140).",
+  "lvl": "intermediário",
+  "opts": [
+   "a recusa em cumprir ordem superior manifestamente ilegal.",
+   "a ausência intencional do servidor ao serviço por mais de 30 dias consecutivos.",
+   "a falta a 3 sessões consecutivas de comissão de processo disciplinar.",
+   "a falta ao serviço, sem causa justificada, por 60 dias interpoladamente, durante o período de 12 meses.",
+   "a ausência ao serviço por mais de 15 dias consecutivos, ainda que justificada."
+  ],
+  "ref": "Lei 8.112/1990, arts. 132, II e III; 138; 139",
+  "set": "diag",
+  "stem": "Segundo a Lei nº 8.112/1990, configura abandono de cargo:",
+  "topic": "DA-8.3.4",
+  "why": [
+   "Não há dever de cumprir ordem manifestamente ilegal (art. 116, IV).",
+   "Correto: art. 138.",
+   "Não corresponde a nenhuma hipótese legal.",
+   "Esse é o conceito de inassiduidade habitual (art. 139).",
+   "Ausência justificada não configura infração."
+  ]
+ },
+ "D20": {
+  "ans": 3,
+  "disc": "DA",
+  "expl": "Após a reforma de 2021, não existe improbidade culposa. O STF, no Tema 1.199, tratou da irretroatividade da reforma quanto às condenações transitadas em julgado.",
+  "lvl": "avançado",
+  "opts": [
+   "A divergência interpretativa da lei, baseada em jurisprudência não pacificada, configura improbidade culposa.",
+   "Os atos que atentam contra os princípios da administração dispensam a demonstração de dolo.",
+   "Os atos que causam lesão ao erário admitem a modalidade culposa.",
+   "A configuração de qualquer ato de improbidade exige dolo, não bastando a voluntariedade do agente.",
+   "O mero exercício da função, sem comprovação de ato doloso com fim ilícito, gera responsabilidade por improbidade."
+  ],
+  "ref": "Lei 8.429/1992, art. 1º (red. Lei 14.230/2021)",
+  "set": "diag",
+  "stem": "Considerando a Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021, assinale a afirmativa correta.",
+  "topic": "DA-12",
+  "why": [
+   "O art. 1º, § 8º, exclui a improbidade nesses casos.",
+   "Todas as modalidades, inclusive a do art. 11, exigem dolo.",
+   "A modalidade culposa foi extinta pela Lei 14.230/2021.",
+   "Correto: art. 1º, §§ 1º a 3º — exige-se dolo, entendido como vontade livre e consciente de alcançar o resultado ilícito.",
+   "O art. 1º, § 3º, afasta essa responsabilização."
+  ]
+ },
+ "D21": {
+  "ans": 4,
+  "disc": "AGP",
+  "expl": "Tríade de Musgrave: alocativa (bens públicos), distributiva (renda) e estabilizadora (macroeconomia).",
+  "lvl": "básico",
+  "opts": [
+   "alocativa.",
+   "reguladora de preços.",
+   "estabilizadora.",
+   "regulatória.",
+   "distributiva."
+  ],
+  "ref": "Finanças Públicas: funções do Estado",
+  "set": "diag",
+  "stem": "Um governo amplia a progressividade do imposto de renda e, com os recursos, financia transferências diretas às famílias de baixa renda. Na classificação de Musgrave, essa atuação corresponde à função:",
+  "topic": "AGP-3.1.2",
+  "why": [
+   "A função alocativa trata do fornecimento de bens públicos e de falhas de mercado.",
+   "Não faz parte da tríade de Musgrave.",
+   "A função estabilizadora busca emprego, estabilidade de preços e crescimento.",
+   "Não faz parte da tríade de Musgrave.",
+   "Correto: ajusta a distribuição de renda."
+  ]
+ },
+ "D22": {
+  "ans": 2,
+  "disc": "AGP",
+  "expl": "As características de Weber são formalidade, impessoalidade e profissionalismo. As disfunções de Merton incluem apego aos regulamentos, excesso de papelório, resistência a mudanças e despersonalização.",
+  "lvl": "básico",
+  "opts": [
+   "a impessoalidade nas relações.",
+   "a competência técnica como critério de seleção.",
+   "o apego excessivo aos regulamentos, que se tornam fins em si mesmos.",
+   "a hierarquia da autoridade.",
+   "a profissionalização dos funcionários."
+  ],
+  "ref": "Teoria da burocracia",
+  "set": "diag",
+  "stem": "Representa uma disfunção da burocracia, segundo Merton:",
+  "topic": "AGP-1.1.2",
+  "why": [
+   "É uma característica do modelo weberiano.",
+   "É uma característica do modelo weberiano (meritocracia).",
+   "Correto: internalização das regras e formalismo excessivo.",
+   "É uma característica do modelo weberiano.",
+   "É uma característica do modelo weberiano."
+  ]
+ },
+ "D23": {
+  "ans": 3,
+  "disc": "AGP",
+  "expl": "A burocracia controla processos (meios); o modelo gerencial controla resultados (fins).",
+  "lvl": "intermediário",
+  "opts": [
+   "a contratualização de metas de desempenho.",
+   "a orientação para resultados.",
+   "a ênfase no cidadão como usuário (ou cliente) dos serviços.",
+   "o controle rígido e a priori dos procedimentos.",
+   "a descentralização e a flexibilização da gestão."
+  ],
+  "ref": "Administração Pública: modelos",
+  "set": "diag",
+  "stem": "NÃO é característica típica da Nova Gestão Pública (New Public Management):",
+  "topic": "AGP-2.1.2",
+  "why": [
+   "É característica da NGP.",
+   "É característica da NGP.",
+   "É característica da NGP.",
+   "Correto: o controle a priori de processos é típico do modelo burocrático. A NGP privilegia o controle a posteriori, de resultados.",
+   "É característica da NGP."
+  ]
+ },
+ "D24": {
+  "ans": 3,
+  "disc": "AGP",
+  "expl": "Pegadinha frequente: a governança AVALIA, DIRECIONA e MONITORA; a gestão planeja, executa e controla. Os mecanismos são liderança, estratégia e controle.",
+  "lvl": "intermediário",
+  "opts": [
+   "planejar, organizar, dirigir e controlar.",
+   "liderança, estratégia e controle.",
+   "formular, implementar e avaliar.",
+   "avaliar, direcionar e monitorar.",
+   "transparência, accountability e participação."
+  ],
+  "ref": "Referencial Básico de Governança (TCU)",
+  "set": "diag",
+  "stem": "Segundo o referencial de governança pública adotado no edital (TCU), as funções da governança são:",
+  "topic": "AGP-2.1.3.2",
+  "why": [
+   "São as funções da administração (gestão).",
+   "São os mecanismos da governança, e não suas funções.",
+   "São fases do ciclo de políticas públicas.",
+   "Correto: avaliar, direcionar e monitorar.",
+   "São princípios ou diretrizes relacionados."
+  ]
+ },
+ "D25": {
+  "ans": 4,
+  "disc": "FD",
+  "expl": "Ordem lógica: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.",
+  "lvl": "intermediário",
+  "opts": [
+   "DISTINCT SUM(valor) > 100000",
+   "WHERE SUM(valor) > 100000",
+   "ORDER BY SUM(valor) > 100000",
+   "GROUP BY valor > 100000",
+   "HAVING SUM(valor) > 100000"
+  ],
+  "ref": "SQL",
+  "set": "diag",
+  "stem": "Em SQL, para listar apenas os contribuintes cuja SOMA de débitos ultrapassa R$ 100 mil, após agrupar a tabela DEBITOS por CPF, deve-se usar:",
+  "topic": "FD-7.1",
+  "why": [
+   "O DISTINCT remove duplicatas e não serve para filtrar.",
+   "O WHERE filtra linhas antes da agregação e não aceita funções de agregação.",
+   "O ORDER BY apenas ordena.",
+   "Agruparia por uma expressão booleana, o que não atende ao pedido.",
+   "Correto: o HAVING filtra grupos após o GROUP BY."
+  ]
+ },
+ "D26": {
+  "ans": 0,
+  "disc": "FD",
+  "expl": "Fluxo básico: clone → (edição) → add → commit → push; para atualizar, pull (fetch + merge).",
+  "lvl": "básico",
+  "opts": [
+   "git clone",
+   "git commit",
+   "git init",
+   "git push",
+   "git merge"
+  ],
+  "ref": "Versionamento de código",
+  "set": "diag",
+  "stem": "No Git, o comando usado para criar uma cópia local completa de um repositório remoto existente é:",
+  "topic": "FD-6.2",
+  "why": [
+   "Correto.",
+   "Registra alterações no histórico local.",
+   "Cria um repositório novo e vazio.",
+   "Envia commits locais ao repositório remoto.",
+   "Integra ramificações (branches)."
+  ]
+ },
+ "D27": {
+  "ans": 0,
+  "disc": "FD",
+  "expl": "Dimensões usuais: completude, unicidade, tempestividade, validade, acurácia e consistência.",
+  "lvl": "intermediário",
+  "opts": [
+   "unicidade.",
+   "acurácia.",
+   "completude.",
+   "validade.",
+   "tempestividade."
+  ],
+  "ref": "Qualidade de dados",
+  "set": "diag",
+  "stem": "Ao consolidar bases cadastrais, a equipe encontrou o mesmo CPF registrado em três linhas, como se fossem três contribuintes distintos. A dimensão de qualidade de dados mais diretamente afetada é a:",
+  "topic": "FD-5.2",
+  "why": [
+   "Correto: a unicidade exige que cada entidade apareça uma única vez.",
+   "A acurácia trata da correspondência com a realidade, e os dados podem estar corretos, apenas duplicados.",
+   "A completude trata de campos ausentes.",
+   "A validade trata da conformidade com formato e domínio.",
+   "A tempestividade trata da atualidade dos dados."
+  ]
+ },
+ "D28": {
+  "ans": 4,
+  "disc": "FD",
+  "expl": "Itens 13 e 14 do edital: alucinação, viés, supervisão humana e proteção de dados. A Portaria RFB 647/2026 reforça que a IA apoia, mas não substitui, a decisão do agente público.",
+  "lvl": "intermediário",
+  "opts": [
+   "O uso de LLM dispensa a responsabilidade decisória do agente público, já que a decisão é automatizada.",
+   "O viés algorítmico só ocorre quando o código do modelo é escrito de forma discriminatória.",
+   "Como são treinados com grandes volumes de dados, os LLMs não produzem informações falsas.",
+   "Inserir dados protegidos por sigilo fiscal em prompts de ferramentas públicas é seguro, pois os prompts não são armazenados.",
+   "A 'alucinação' consiste na geração de conteúdo plausível, porém incorreto ou sem fundamento, o que exige verificação e supervisão humana."
+  ],
+  "ref": "Edital FD 13–14, 19; Portaria RFB 647/2026",
+  "set": "diag",
+  "stem": "Sobre modelos de linguagem de grande escala (LLMs) usados na administração tributária, assinale a afirmativa correta.",
+  "topic": "FD-13.3",
+  "why": [
+   "A responsabilidade continua sendo do agente público (supervisão humana).",
+   "O viés também decorre dos dados de treinamento.",
+   "O volume de dados não impede erros probabilísticos.",
+   "É um risco de vazamento, e o sigilo fiscal impõe cautela.",
+   "Correto."
+  ]
+ },
+ "D29": {
+  "ans": 2,
+  "disc": "CON",
+  "expl": "Fatos permutativos não alteram o PL. Fatos modificativos (receitas e despesas) alteram. Fatos mistos combinam os dois.",
+  "lvl": "básico",
+  "opts": [
+   "aumento do ativo e do patrimônio líquido.",
+   "redução do ativo e aumento do passivo.",
+   "aumento do ativo e do passivo, sem alterar o patrimônio líquido.",
+   "aumento do passivo e redução do patrimônio líquido.",
+   "permuta entre contas do ativo, sem alterar o passivo."
+  ],
+  "ref": "Fatos contábeis",
+  "set": "diag",
+  "stem": "A compra de mercadorias para revenda, a prazo, no valor de R$ 1.000,00, sem tributos recuperáveis, provoca:",
+  "topic": "CON-2",
+  "why": [
+   "O PL não se altera (fato permutativo).",
+   "O ativo aumenta.",
+   "Correto: D – Estoques; C – Fornecedores (fato permutativo aumentativo do ativo e do passivo).",
+   "Não há despesa.",
+   "Haveria permuta no ativo se a compra fosse à vista."
+  ]
+ },
+ "D30": {
+  "ans": 4,
+  "disc": "CON",
+  "expl": "A base depreciável é o custo menos o valor residual. Valor contábil = custo − depreciação acumulada (− perdas por redução ao valor recuperável).",
+  "lvl": "intermediário",
+  "opts": [
+   "R$ 60.000",
+   "R$ 82.000",
+   "R$ 46.000",
+   "R$ 80.000",
+   "R$ 64.000"
+  ],
+  "ref": "NBC TG 27",
+  "set": "diag",
+  "stem": "Uma máquina foi adquirida em 2 de janeiro do ano X1 por R$ 100.000, com valor residual estimado de R$ 10.000 e vida útil de 5 anos (método linear). Ao final de X2, seu valor contábil é:",
+  "topic": "CON-7",
+  "why": [
+   "Desconsidera o valor residual: 100.000 − 2 × 20.000.",
+   "Corresponde a apenas 1 ano.",
+   "Corresponde a 3 anos.",
+   "Corresponde a apenas 1 ano sem valor residual.",
+   "Correto: depreciação anual = (100.000 − 10.000)/5 = 18.000; após 2 anos = 36.000; 100.000 − 36.000 = 64.000."
+  ]
+ },
+ "D31": {
+  "ans": 1,
+  "disc": "CON",
+  "expl": "PEPS: as primeiras unidades a entrar são as primeiras a sair. O UEPS é vedado pela NBC TG 16 e também não é aceito pelo fisco.",
+  "lvl": "intermediário",
+  "opts": [
+   "R$ 150",
+   "R$ 160",
+   "R$ 180",
+   "R$ 170",
+   "R$ 165"
+  ],
+  "ref": "NBC TG 16",
+  "set": "diag",
+  "stem": "Uma empresa sem estoque inicial comprou 10 unidades a R$ 10 e, em seguida, 10 unidades a R$ 12. Depois vendeu 15 unidades. Pelo método PEPS, o custo das mercadorias vendidas é:",
+  "topic": "CON-11",
+  "why": [
+   "Aplica R$ 10 a todas as unidades.",
+   "Correto: 10 × 10 + 5 × 12 = 160.",
+   "Aplica R$ 12 a todas as unidades.",
+   "Seria o UEPS (vedado pela NBC TG 16): 10 × 12 + 5 × 10.",
+   "Pela média ponderada: 15 × 11."
+  ]
+ },
+ "D32": {
+  "ans": 3,
+  "disc": "CON",
+  "expl": "Investimento: compra e venda de ativos de longo prazo. Financiamento: empréstimos, capital e (em regra) dividendos. Operacional: receitas e despesas principais.",
+  "lvl": "básico",
+  "opts": [
+   "operacionais.",
+   "de financiamento.",
+   "operacionais, se a empresa adotar o método indireto.",
+   "de investimento.",
+   "não monetárias, sem evidenciação."
+  ],
+  "ref": "NBC TG 03",
+  "set": "diag",
+  "stem": "Na Demonstração dos Fluxos de Caixa, o pagamento à vista pela aquisição de um imóvel para uso da empresa é classificado como fluxo das atividades:",
+  "topic": "CON-14.5",
+  "why": [
+   "Não decorre das operações principais da empresa.",
+   "O financiamento envolve captação ou remuneração de recursos de sócios e credores.",
+   "O método (direto ou indireto) só afeta a apresentação do fluxo operacional.",
+   "Correto: aquisição de ativo de longo prazo.",
+   "Houve saída de caixa."
+  ]
+ },
+ "D33": {
+  "ans": 2,
+  "disc": "DTP",
+  "expl": "Exceções à noventena (e não à anual): IR e fixação da base de cálculo de IPTU e IPVA. Exceções a ambas: II, IE, IOF, IEG e empréstimo compulsório por guerra ou calamidade.",
+  "lvl": "intermediário",
+  "opts": [
+   "90 dias após a publicação, independentemente do exercício.",
+   "90 dias após a publicação, desde que já iniciado o exercício X2.",
+   "1º de janeiro de X2.",
+   "15 de dezembro de X1.",
+   "1º de janeiro de X3."
+  ],
+  "ref": "CF/88, art. 150, III, b e c, e § 1º",
+  "set": "diag",
+  "stem": "Lei federal publicada em 15 de dezembro do ano X1 majorou as alíquotas do imposto de renda. Considerando os princípios constitucionais tributários, a majoração pode ser exigida a partir de:",
+  "topic": "DTP-1.2.2",
+  "why": [
+   "Ignora a anterioridade anual.",
+   "Ignora que o IR está fora da noventena.",
+   "Correto: o IR é exceção apenas à noventena (art. 150, § 1º), mas obedece à anterioridade anual.",
+   "A anterioridade anual impede.",
+   "Não há esse requisito."
+  ]
+ },
+ "D34": {
+  "ans": 0,
+  "disc": "DTP",
+  "expl": "Suspensão (art. 151): moratória, depósito integral, reclamações e recursos, liminar em mandado de segurança, liminar ou tutela antecipada em outras ações, parcelamento. Exclusão: isenção e anistia. O restante do art. 156 é extinção.",
+  "lvl": "básico",
+  "opts": [
+   "o depósito do seu montante integral.",
+   "a isenção.",
+   "a remissão.",
+   "a anistia.",
+   "a compensação."
+  ],
+  "ref": "CTN, arts. 151, 156 e 175",
+  "set": "diag",
+  "stem": "Nos termos do CTN, suspende a exigibilidade do crédito tributário:",
+  "topic": "DTP-1.13.4",
+  "why": [
+   "Correto (art. 151, II).",
+   "Exclui o crédito (art. 175, I).",
+   "Extingue o crédito (art. 156, IV).",
+   "Exclui o crédito (art. 175, II).",
+   "Extingue o crédito (art. 156, II)."
+  ]
+ },
+ "D35": {
+  "ans": 2,
+  "disc": "DTP",
+  "expl": "Com pagamento parcial: art. 150, § 4º (5 anos do fato gerador). Sem pagamento, ou com dolo, fraude ou simulação: art. 173, I. Se houver declaração do débito (DCTF, GFIP), o crédito já está constituído (Súmula 436/STJ) e o que corre é a prescrição.",
+  "lvl": "avançado",
+  "opts": [
+   "é de 10 anos, somando-se os prazos dos arts. 150, § 4º, e 173, I.",
+   "não corre enquanto o contribuinte permanecer omisso.",
+   "inicia-se em 1º de janeiro de 2021, nos termos do art. 173, I, do CTN.",
+   "conta-se a partir do fato gerador, nos termos do art. 150, § 4º, do CTN.",
+   "inicia-se na data em que a autoridade toma ciência da omissão."
+  ],
+  "ref": "CTN, arts. 150, § 4º, e 173, I; Súmulas 436 e 555/STJ",
+  "set": "diag",
+  "stem": "Tributo sujeito a lançamento por homologação teve fato gerador em março de 2020. O contribuinte não declarou o débito nem antecipou qualquer pagamento. O prazo decadencial para o lançamento de ofício:",
+  "topic": "DTP-1.13.3",
+  "why": [
+   "A tese dos 'cinco mais cinco' foi rechaçada pelo STJ.",
+   "A omissão não impede o curso da decadência.",
+   "Correto: sem pagamento, aplica-se o art. 173, I (Súmula 555/STJ). O prazo termina em 31/12/2025.",
+   "O art. 150, § 4º, aplica-se quando há pagamento antecipado (sem dolo, fraude ou simulação).",
+   "Não existe esse termo inicial no CTN."
+  ]
+ },
+ "D36": {
+  "ans": 2,
+  "disc": "DTP",
+  "expl": "Prazos-chave: 12 meses (obrigatório; +12 com mais de 120 contribuições; +12 para desempregado registrado), 12 meses (doença de segregação compulsória e recluso), 3 meses (serviço militar), 6 meses (facultativo).",
+  "lvl": "intermediário",
+  "opts": [
+   "o segurado obrigatório, por prazo indeterminado após cessar o exercício de atividade remunerada.",
+   "o segurado retido ou recluso, até 6 meses após o livramento.",
+   "o segurado facultativo, até 6 meses após a cessação das contribuições.",
+   "o segurado facultativo, até 12 meses após a cessação das contribuições.",
+   "o segurado incorporado às Forças Armadas, até 12 meses após o licenciamento."
+  ],
+  "ref": "Lei 8.213/1991, art. 15",
+  "set": "diag",
+  "stem": "Quanto ao período de graça no RGPS (Lei nº 8.213/1991, art. 15), mantém a qualidade de segurado, independentemente de contribuições:",
+  "topic": "DTP-2.5.7.1",
+  "why": [
+   "O obrigatório mantém a qualidade por até 12 meses (inciso II), prorrogáveis nas hipóteses dos §§ 1º e 2º. Prazo indeterminado só para quem está em gozo de benefício (inciso I).",
+   "Para o recluso, são 12 meses após o livramento (inciso IV).",
+   "Correto (inciso VI).",
+   "Para o facultativo, o prazo é de 6 meses (inciso VI).",
+   "Para quem presta serviço militar, são 3 meses após o licenciamento (inciso V)."
+  ]
+ },
+ "D37": {
+  "ans": 3,
+  "disc": "LT",
+  "expl": "Sistemas do IRPF: retenção como antecipação (ajuste), exclusiva na fonte (13º, PLR, aplicações financeiras), definitiva (ganho de capital) e carnê-leão. A FGV gosta de trocar esses rótulos.",
+  "lvl": "intermediário",
+  "opts": [
+   "tributação pelo carnê-leão.",
+   "tributação definitiva como ganho de capital.",
+   "isenção total.",
+   "tributação exclusiva na fonte, em separado dos demais rendimentos.",
+   "tributação no ajuste anual, somado aos demais rendimentos tributáveis."
+  ],
+  "ref": "RIR/2018 (Decreto 9.580/2018): tributação exclusiva na fonte da gratificação natalina",
+  "set": "diag",
+  "stem": "Em relação ao IRPF, o 13º salário recebido por empregado é submetido à:",
+  "topic": "LT-1.3.5",
+  "why": [
+   "O carnê-leão se aplica a rendimentos recebidos de pessoa física ou do exterior.",
+   "Não é ganho de capital.",
+   "Não há isenção.",
+   "Correto: tributação exclusiva na fonte, separada dos demais rendimentos do mês.",
+   "O 13º não entra na base do ajuste."
+  ]
+ },
+ "D38": {
+  "ans": 1,
+  "disc": "LT",
+  "expl": "Cumulativo: 0,65% + 3% = 3,65%, sem créditos. Não cumulativo: 1,65% + 7,6% = 9,25%, com créditos. Atenção: pela reforma tributária (LC 214/2025), a CBS substitui o PIS e a Cofins a partir de 2027. Acompanhe como a banca tratará o tema, já que o edital mantém o PIS/Cofins no programa.",
+  "lvl": "intermediário",
+  "opts": [
+   "0,65% e 3%.",
+   "1,65% e 7,6%.",
+   "0,65% e 7,6%.",
+   "1% e 4%.",
+   "1,65% e 3%."
+  ],
+  "ref": "Leis 10.637/2002 e 10.833/2003; LC 214/2025",
+  "set": "diag",
+  "stem": "No regime NÃO cumulativo da Contribuição para o PIS/Pasep e da Cofins (Leis nºs 10.637/2002 e 10.833/2003), as alíquotas gerais são, respectivamente:",
+  "topic": "LT-3.2.3",
+  "why": [
+   "São as alíquotas do regime cumulativo.",
+   "Correto.",
+   "Mistura os dois regimes.",
+   "Não correspondem às alíquotas gerais.",
+   "Mistura os dois regimes."
+  ]
+ },
+ "D39": {
+  "ans": 0,
+  "disc": "LT",
+  "expl": "ME: até R$ 360 mil. EPP: acima de R$ 360 mil até R$ 4,8 milhões. Sublimite para ICMS e ISS: R$ 3,6 milhões. MEI: R$ 81 mil (confira eventuais atualizações legislativas).",
+  "lvl": "básico",
+  "opts": [
+   "superior a R$ 360.000,00 e igual ou inferior a R$ 4.800.000,00.",
+   "superior a R$ 81.000,00 e igual ou inferior a R$ 360.000,00.",
+   "superior a R$ 4.800.000,00 e igual ou inferior a R$ 78.000.000,00.",
+   "igual ou inferior a R$ 360.000,00.",
+   "superior a R$ 3.600.000,00 e igual ou inferior a R$ 4.800.000,00."
+  ],
+  "ref": "LC 123/2006, art. 3º e art. 19",
+  "set": "diag",
+  "stem": "Segundo a LC nº 123/2006, considera-se empresa de pequeno porte, para fins do Simples Nacional, a pessoa jurídica que aufira, em cada ano-calendário, receita bruta:",
+  "topic": "LT-10.1",
+  "why": [
+   "Correto (art. 3º, II).",
+   "Mistura o limite do MEI com o da ME.",
+   "Esse é o limite do lucro presumido, e não do Simples.",
+   "Esse é o limite da microempresa.",
+   "Confunde com o sublimite estadual de ICMS/ISS (R$ 3,6 milhões)."
+  ]
+ },
+ "D40": {
+  "ans": 0,
+  "disc": "LT",
+  "expl": "CTN, art. 46: desembaraço, saída e arrematação. A entrada de insumos só gera crédito. Atenção à reforma tributária: o IPI terá alíquotas zeradas a partir de 2027, exceto para produtos com industrialização incentivada na ZFM.",
+  "lvl": "intermediário",
+  "opts": [
+   "a entrada de insumo adquirido no estabelecimento industrial.",
+   "a arrematação de produto apreendido ou abandonado, levado a leilão.",
+   "o desembaraço aduaneiro de produto de procedência estrangeira.",
+   "a saída de produto do estabelecimento industrial ou equiparado.",
+   "a saída, do estabelecimento importador, de produto de procedência estrangeira revendido."
+  ],
+  "ref": "CTN, art. 46; RIPI/2010",
+  "set": "diag",
+  "stem": "NÃO constitui fato gerador do IPI:",
+  "topic": "LT-4.2",
+  "why": [
+   "Correto: a entrada de insumo gera crédito (não cumulatividade), e não incidência.",
+   "É fato gerador (CTN, art. 46, III).",
+   "É fato gerador (CTN, art. 46, I).",
+   "É fato gerador (CTN, art. 46, II).",
+   "É fato gerador, pois o importador é equiparado a industrial (STF, Tema 906)."
+  ]
+ },
+ "D41": {
+  "ans": 0,
+  "disc": "LA",
+  "expl": "O fato gerador é a entrada no território aduaneiro, mas o momento de cálculo é, em regra, o registro da DI/DUIMP. Atenção às exceções (mercadoria extraviada, abandonada etc.).",
+  "lvl": "intermediário",
+  "opts": [
+   "na data do registro da declaração de importação submetida a despacho para consumo.",
+   "na data da chegada do veículo transportador ao porto.",
+   "na data do pagamento do frete internacional.",
+   "na data do embarque da mercadoria no exterior.",
+   "na data do desembaraço aduaneiro."
+  ],
+  "ref": "DL 37/1966, art. 23; Decreto 6.759/2009, art. 73",
+  "set": "diag",
+  "stem": "Para efeito de cálculo do Imposto de Importação, considera-se ocorrido o fato gerador, na importação para consumo:",
+  "topic": "LA-5.1.1",
+  "why": [
+   "Correto (Decreto-Lei 37/1966, art. 23; Regulamento Aduaneiro, art. 73, I).",
+   "A chegada não é o marco de cálculo do despacho para consumo.",
+   "Não tem relevância para o fato gerador.",
+   "Não tem relevância para o fato gerador.",
+   "O desembaraço é o marco do IPI-importação, e não do II."
+  ]
+ },
+ "D42": {
+  "ans": 0,
+  "disc": "LA",
+  "expl": "Alíquota ad valorem: base = valor aduaneiro (AVA/GATT, art. VII). Alíquota específica: base = quantidade.",
+  "lvl": "básico",
+  "opts": [
+   "o valor aduaneiro, apurado segundo as normas do Acordo de Valoração Aduaneira (GATT).",
+   "o valor da mercadoria acrescido dos tributos internos.",
+   "a quantidade de mercadoria expressa na unidade de medida estatística.",
+   "o preço de venda da mercadoria no mercado interno.",
+   "o valor FOB declarado na fatura comercial, sem ajustes."
+  ],
+  "ref": "Decreto 6.759/2009, art. 75; AVA/GATT",
+  "set": "diag",
+  "stem": "Quando a alíquota do Imposto de Importação for ad valorem, a base de cálculo é:",
+  "topic": "LA-5.1.3",
+  "why": [
+   "Correto.",
+   "Os tributos internos não integram a base do II.",
+   "Essa seria a base da alíquota específica.",
+   "O preço no mercado interno não é a base do II.",
+   "O valor aduaneiro inclui ajustes (frete e seguro até o local de importação, no Brasil, entre outros)."
+  ]
+ },
+ "D43": {
+  "ans": 4,
+  "disc": "LA",
+  "expl": "Drawback: suspensão (exportação futura), isenção (reposição de estoque após a exportação) e restituição. Existe também o drawback integrado (aquisição no mercado interno).",
+  "lvl": "intermediário",
+  "opts": [
+   "há restituição dos tributos pagos na importação de insumos já utilizados em produtos exportados.",
+   "não há compromisso de exportação vinculado ao regime.",
+   "suspende-se a exigência do Imposto de Exportação sobre o produto final.",
+   "há isenção dos tributos na importação de insumos em quantidade equivalente à utilizada em produtos já exportados.",
+   "suspende-se o pagamento dos tributos incidentes na importação de mercadoria a ser utilizada na industrialização de produto a ser exportado."
+  ],
+  "ref": "Decreto 6.759/2009, arts. 383 e seguintes",
+  "set": "diag",
+  "stem": "Na modalidade drawback suspensão:",
+  "topic": "LA-4.1.4.1",
+  "why": [
+   "Descreve a modalidade restituição.",
+   "O compromisso de exportação é essencial ao regime.",
+   "O regime alcança os tributos na importação ou aquisição de insumos.",
+   "Descreve a modalidade isenção (antiga 'reposição').",
+   "Correto."
+  ]
+ },
+ "D44": {
+  "ans": 1,
+  "disc": "LA",
+  "expl": "Território aduaneiro = todo o território nacional, dividido em zona primária (pontos alfandegados) e zona secundária (o restante, incluídas as águas territoriais e o espaço aéreo).",
+  "lvl": "básico",
+  "opts": [
+   "Os recintos alfandegados só podem existir na zona primária.",
+   "Divide-se em zona primária e zona secundária, e esta compreende a parte restante do território aduaneiro, nela incluídas as águas territoriais e o espaço aéreo.",
+   "Compreende apenas os portos e aeroportos alfandegados.",
+   "A zona primária abrange todo o território nacional, exceto as áreas de livre comércio.",
+   "As áreas de controle integrado com países limítrofes não podem integrar a zona primária."
+  ],
+  "ref": "Decreto 6.759/2009, arts. 2º e 3º",
+  "set": "diag",
+  "stem": "Sobre o território aduaneiro, assinale a afirmativa correta.",
+  "topic": "LA-1.1",
+  "why": [
+   "Também há recintos alfandegados na zona secundária (portos secos, por exemplo).",
+   "Correto (Regulamento Aduaneiro, art. 3º).",
+   "O território aduaneiro é todo o território nacional.",
+   "A zona primária é restrita a portos, aeroportos e pontos de fronteira alfandegados.",
+   "O Regulamento Aduaneiro permite que essas áreas integrem a zona primária (art. 3º, § 2º)."
+  ]
+ }
+}
